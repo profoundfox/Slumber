@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "7QN1lEKcAfY=",
+  "dgSpecHash": "DXxpSPY2wb4=",
   "success": true,
   "projectFilePath": "/Users/nilslauvstad/Git/Slumber/Slumber.csproj",
   "expectedPackageFiles": [
@@ -27,7 +27,9 @@
     "/Users/nilslauvstad/.nuget/packages/stbimagesharp/2.30.15/stbimagesharp.2.30.15.nupkg.sha512",
     "/Users/nilslauvstad/.nuget/packages/stbimagewritesharp/1.16.7/stbimagewritesharp.1.16.7.nupkg.sha512",
     "/Users/nilslauvstad/.nuget/packages/system.data.datasetextensions/4.5.0/system.data.datasetextensions.4.5.0.nupkg.sha512",
-    "/Users/nilslauvstad/.nuget/packages/textcopy/6.2.1/textcopy.6.2.1.nupkg.sha512"
+    "/Users/nilslauvstad/.nuget/packages/textcopy/6.2.1/textcopy.6.2.1.nupkg.sha512",
+    "/Users/nilslauvstad/.nuget/packages/microsoft.netcore.app.runtime.osx-arm64/10.0.15/microsoft.netcore.app.runtime.osx-arm64.10.0.15.nupkg.sha512",
+    "/Users/nilslauvstad/.nuget/packages/microsoft.aspnetcore.app.runtime.osx-arm64/10.0.15/microsoft.aspnetcore.app.runtime.osx-arm64.10.0.15.nupkg.sha512"
   ],
   "logs": []
 }

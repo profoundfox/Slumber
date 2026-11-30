@@ -28,6 +28,12 @@ namespace Slumber
       {
         n.BackBufferColor = new Color(154, 39, 12);
       });
+
+      new Sprite2D().Set(n =>
+      {
+        n.Texture = new TextureRegion(Core.Resource.Load<Texture2D>("Graphics/Background/moltenburrowbg"), new Rectangle(0, 0, 640, 609));
+        n.Position = new Vector2(-60, -170);
+      });
       
       var t = DotTiledBridge.Load(mapPath, this, loader);
 

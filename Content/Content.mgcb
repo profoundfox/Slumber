@@ -635,3 +635,15 @@
 
 #begin Maps/Burrow/burrow-1.tmx
 /copy:Maps/Burrow/burrow-1.tmx
+
+#begin Graphics/Background/moltenburrowbg.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Graphics/Background/moltenburrowbg.png
