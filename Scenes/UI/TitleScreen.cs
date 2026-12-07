@@ -609,7 +609,7 @@ public class TitleScreen : Scene
       Move(upPressed, downPressed, leftPressed, rightPressed);
   }
 
-  public override void Submit(BatchLayer layer)
+  public override void Submit(ProcessedBatchLayer layer)
   {
     base.Submit(layer);
 

@@ -157,6 +157,7 @@ namespace Slumber
           n.Depth = 99;
           n.Name = "Health";
           n.Seperated = true;
+          n.Material.Local = n.Material.Local with { Post = true };
           n.Frame = 1;
         });
 
@@ -200,7 +201,7 @@ namespace Slumber
         Properties.AttackCounter = 0;
     }
 
-    public override void Submit(BatchLayer layer)
+    public override void Submit(ProcessedBatchLayer layer)
     {
       base.Submit(layer);
 
@@ -215,7 +216,7 @@ namespace Slumber
       if (fps >= 60)
         color = Color.Green;
 
-      Core.Batch.Submit(new FontRenderUnit
+      Core.ProcessedBatch.Submit(new FontRenderUnit
       {
         Params = RenderUnitParams.Identity with
         {

@@ -68,7 +68,7 @@ public class Eagle : Node2D
       return;
   }
 
-  public override void Submit(BatchLayer layer)
+  public override void Submit(ProcessedBatchLayer layer)
   {
     base.Submit(layer);
   }

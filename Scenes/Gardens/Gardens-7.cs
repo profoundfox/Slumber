@@ -109,7 +109,7 @@ public class Gardens7 : Scene
 
   }
 
-  public override void Submit(BatchLayer layer)
+  public override void Submit(ProcessedBatchLayer layer)
   {
     base.Submit(layer);
   }

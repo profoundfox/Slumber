@@ -16,7 +16,7 @@ public class GumManager
     SystemManagers.Default.Initialize(Core.Instance.GraphicsDevice);
     GumBatch = new GumBatch();
     
-    Core.Batch.OnPost += Draw;
+    Core.ProcessedBatch.OnPost += Draw;
   }
 
   public void Update(GameTime gameTime)

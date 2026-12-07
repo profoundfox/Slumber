@@ -63,7 +63,7 @@ public class SnowEmitter : Node2D
     Emitter2.Emit(new Vector2(MathE.Random.Next(c.Bounds.Right - 320, c.Bounds.Right + 320), c.Bounds.Top - 20), 3);
   }
 
-  public override void Submit(BatchLayer layer)
+  public override void Submit(ProcessedBatchLayer layer)
   {
     base.Submit(layer);
   }

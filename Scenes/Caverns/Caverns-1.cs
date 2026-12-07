@@ -79,7 +79,7 @@ public class Caverns1 : Scene
       new Enemy().Set("Position", Core.Token.Get<Player>()?.Transform.Global.Position + offset);
   }
 
-  public override void Submit(BatchLayer layer)
+  public override void Submit(ProcessedBatchLayer layer)
   {
     base.Submit(layer);
   }

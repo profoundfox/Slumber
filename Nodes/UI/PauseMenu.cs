@@ -103,7 +103,7 @@ public class PauseMenu : Node2D
     Core.Time.TimeScale = 1f;
   }
 
-  public override void Submit(BatchLayer layer)
+  public override void Submit(ProcessedBatchLayer layer)
   {
     Main.GumManager.Submit(Root.Visual); 
   }
