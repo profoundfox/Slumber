@@ -1,0 +1,424 @@
+{
+    "activeFile": "Burrow/burrow-1.tmx",
+    "expandedProjectPaths": [
+        "Catacombs",
+        "Burrow",
+        "Gardens",
+        "Termplates",
+        "Green",
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "/Users/nilslauvstad/Git/Slumber/Assets/Atlas.tsx": {
+            "scaleInDock": 1
+        },
+        "Atlas.tsx": {
+            "scaleInDock": 2.4624,
+            "scaleInEditor": 0.7423
+        },
+        "Big/Big.tmx": {
+            "scale": 0.9302,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 255.85895506342717,
+                "y": 255.8589550634272
+            }
+        },
+        "Bricks/Bricks.tmx": {
+            "scale": 0.9047,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 0,
+                "y": 256.43859843041895
+            }
+        },
+        "Burrow/burrow-1.tmx": {
+            "expandedObjectLayers": [
+                2,
+                3
+            ],
+            "scale": 1.2955,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": -16.981860285604,
+                "y": -22.385179467387104
+            }
+        },
+        "Catacombs/Catacombs-1.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 1.1176,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": -1303.2390837508951,
+                "y": 217.4302075876879
+            }
+        },
+        "Catacombs/catacombs-test-1.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 0.6776,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": -384.4451003541913,
+                "y": -0.737898465171213
+            }
+        },
+        "Catacombs/map.tmx": {
+            "scale": 1.1764,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 889.5783747024823,
+                "y": 50.15300918055084
+            }
+        },
+        "Catacombs/map.tmx#spritefusion": {
+            "scaleInDock": 1
+        },
+        "Caverns/Caverns-1.tmx": {
+            "scale": 1.6849,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": -74.78188616535107,
+                "y": -52.82212594219243
+            }
+        },
+        "Caverns/caverns-1.tmx": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 3.1576,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": -1.5834811249049778,
+                "y": 2.691917912338482
+            }
+        },
+        "Gardens/flat-gardens-test.tmx": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 0.8733,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": -1064.926142219169,
+                "y": -5.725409366769725
+            }
+        },
+        "Gardens/gardens-1.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.7603,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 127.8191217406124,
+                "y": 0
+            }
+        },
+        "Gardens/gardens-10.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.1133,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": -259.58861043743826,
+                "y": -4.042037186742107
+            }
+        },
+        "Gardens/gardens-11.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 5.7096,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 180.92335715286535,
+                "y": -3.7655877819812247
+            }
+        },
+        "Gardens/gardens-12.tmx": {
+            "expandedObjectLayers": [
+                2,
+                3
+            ],
+            "scale": 2.3326,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 59.590156906456315,
+                "y": 42.01320414987569
+            }
+        },
+        "Gardens/gardens-2-.tmx": {
+            "scale": 1.1483,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 128.015327005138,
+                "y": -256.03065401027607
+            }
+        },
+        "Gardens/gardens-2-2.tmx": {
+            "expandedObjectLayers": [
+                2,
+                3
+            ],
+            "scale": 1.7151,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 499.0962626085942,
+                "y": 79.58719608186112
+            }
+        },
+        "Gardens/gardens-2.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 3.281,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": -170.37488570557755,
+                "y": 95.09295946357817
+            }
+        },
+        "Gardens/gardens-3.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.5095,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 185.49188473004307,
+                "y": 45.37926465717126
+            }
+        },
+        "Gardens/gardens-4.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 0.4235,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 658.7957497048405,
+                "y": 75.56080283353015
+            }
+        },
+        "Gardens/gardens-5.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.0818,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 383.61989277130704,
+                "y": -0.9243852837862505
+            }
+        },
+        "Gardens/gardens-6.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 2.1001,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 0,
+                "y": -128.08913861244702
+            }
+        },
+        "Gardens/gardens-7 copy.tmx": {
+            "scale": 1.9747,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 224.33787410745938,
+                "y": -254.2158302526966
+            }
+        },
+        "Gardens/gardens-7-copy.tmx": {
+            "scale": 1.4866,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": -256.28951970940403,
+                "y": -384.09794161173147
+            }
+        },
+        "Gardens/gardens-7.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.5301,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": -256.19240572511603,
+                "y": -384.28860858767405
+            }
+        },
+        "Gardens/gardens-8.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 0.6566,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 127.93176972281447,
+                "y": 0
+            }
+        },
+        "Gardens/gardens-9.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.753,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 288.64803194523677,
+                "y": -9.127210496292065
+            }
+        },
+        "Gardens/gardens-test-1.tmx": {
+            "expandedObjectLayers": [
+                2,
+                4
+            ],
+            "scale": 0.8206,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 256.5196197903973,
+                "y": -0.6093102607848095
+            }
+        },
+        "Green/Green.tmx": {
+            "expandedObjectLayers": [
+                5
+            ],
+            "scale": 1.1299,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": -654.4826975838571,
+                "y": -37.17143110009738
+            }
+        },
+        "Heights/Snow.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.4901,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": -383.5951846561926,
+                "y": 0
+            }
+        },
+        "Heights/heights-1.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5
+            ],
+            "scale": 4.0796,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": -1.9609765663300323,
+                "y": -75.98784194528875
+            }
+        },
+        "Heights/heights-2.tmx": {
+            "scale": 5.5649,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 0,
+                "y": 127.94479685169546
+            }
+        },
+        "Template.tmx": {
+            "scale": 0.1489013671875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 130.95917363502213,
+                "y": -258.56041974094114
+            }
+        },
+        "Termplates/GardensTemplate.tmx": {
+            "scale": 4.3998,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 7.9549070412291485,
+                "y": 7.9549070412291485
+            }
+        },
+        "Termplates/HeightsTemplate.tmx": {
+            "scale": 0.3214,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 9.334163036714472,
+                "y": 9.334163036714358
+            }
+        },
+        "Termplates/Template.tmx": {
+            "scale": 0.8279,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 8.455127430849132,
+                "y": 81.53158594033096
+            }
+        },
+        "Test/Test.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.9339,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": -255.91605096905448,
+                "y": 255.9160509690546
+            }
+        }
+    },
+    "last.exportedFilePath": "/Users/nilslauvstad/Git/Slumber/Assets/Maps/Gardens",
+    "last.imagePath": "/Users/nilslauvstad/Git/Slumber/Assets/Maps",
+    "last.objectTemplatePath": "/Users/nilslauvstad/Git/Slumber/Assets/Maps/Termplates",
+    "map.fixedSize": false,
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "Gardens/gardens-12.tmx",
+        "Gardens/flat-gardens-test.tmx",
+        "Burrow/burrow-1.tmx"
+    ],
+    "project": "Slumber.tiled-project",
+    "property.type": "int",
+    "recentFiles": [
+        "Gardens/gardens-12.tmx",
+        "Gardens/flat-gardens-test.tmx",
+        "Burrow/burrow-1.tmx",
+        "Heights/heights-1.tmx",
+        "Gardens/gardens-9.tmx",
+        "Gardens/gardens-4.tmx",
+        "Gardens/gardens-5.tmx",
+        "Gardens/gardens-7.tmx",
+        "Gardens/gardens-8.tmx",
+        "Gardens/gardens-7-copy.tmx",
+        "Gardens/gardens-1.tmx",
+        "Gardens/gardens-2-.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

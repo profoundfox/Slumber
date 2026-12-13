@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "DesktopVK",
+    "Projects": [
+      {
+        "Path": "Platforms\\DesktopVK\\Slumber.DesktopVK.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Assets\\Assets.csproj",
+        "Action": "None"
+      }
+    ]
+  }
+]
